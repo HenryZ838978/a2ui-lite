@@ -1,0 +1,12 @@
+{
+  "ts": "2026-12-02T12:33:21Z",
+  "resume_got_initial": true,
+  "resume_initial_seq": 0,
+  "resume_tree_matches": true,
+  "resume_ready_resumed": true,
+  "resume_errors": [],
+  "unknown_resume_error": true,
+  "resume_then_close_clean": true,
+  "GATE_RESUME_PASS": true,
+  "framesA_count": 3
+}

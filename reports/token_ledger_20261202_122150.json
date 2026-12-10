@@ -1,0 +1,9 @@
+{
+  "ts": "2026-12-02T12:21:50Z",
+  "chat_completion_tokens_median": 192,
+  "a2ui_completion_tokens_median": 71,
+  "token_ratio": 0.37,
+  "gate_ratio_le_50pct": true,
+  "chat_sample": "当然可以！以下是对你提供的文本的总结：\n\n---\n\n**要点：**  \n- 清灶是一个本机后台任务料理台，每个长任务称为“一锅”，通过 `tab` 操作查看进度。  \n- 关键动作会弹出原生审批卡，确认后才会执行。  \n- Host Ser",
+  "a2ui_sample": "{\"points\": [\"清灶是本机后台任务料理台\", \"长任务为一锅，tab即锅\", \"关键动作弹出原生审批卡\", \"host管理session与模板\"], \"conclusion\": \"清灶实现高效任务管理\", \"risks\": [\"审"
+}

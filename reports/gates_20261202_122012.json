@@ -1,0 +1,21 @@
+{
+  "ts": "2026-12-02T12:20:01Z",
+  "g1_single_initial": true,
+  "g2_move_ops": 0,
+  "g2_pass": true,
+  "g3_apply_p50_ms": 2.366,
+  "g3_apply_p95_ms": 2.366,
+  "g3_pass": true,
+  "g3_final_nodes": 3004,
+  "g3_frames": 3,
+  "g3_ops_total": 1007,
+  "g4_sent": 20,
+  "g4_responses": 22,
+  "g4_errors": 0,
+  "g4_stopped": true,
+  "g4_pass": true,
+  "g5_non_localhost": [],
+  "g5_pass": true,
+  "g5_server_pid": "83099",
+  "ALL_PASS": true
+}

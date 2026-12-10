@@ -1,0 +1,16 @@
+{
+  "ts": "2026-12-02T12:37:16Z",
+  "initial_rows": 4,
+  "l0_no_card": true,
+  "l2_card_shown": true,
+  "l2_confirm_moves": true,
+  "l2_cancel_keeps": true,
+  "l1_remember_direct": true,
+  "l3_card_shown": true,
+  "l3_first_confirm_no_exec": true,
+  "l3_second_confirm_executes": true,
+  "move_ops_total": 4,
+  "rearrange_move_only": true,
+  "ids_all_preserved": true,
+  "GATE_APPROVAL_PASS": true
+}

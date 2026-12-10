@@ -1,0 +1,924 @@
+{
+  "ts": "2026-12-10T05:13:19Z",
+  "rounds": [
+    {
+      "round": 1,
+      "start": "13:13:19",
+      "pytest": {
+        "pass": true
+      },
+      "gates": {
+        "pass": true
+      },
+      "incremental": {
+        "pass": true
+      },
+      "reflow": {
+        "pass": true
+      },
+      "token_ledger": {
+        "pass": true
+      },
+      "cloud_audit": {
+        "pass": true
+      },
+      "approval": {
+        "pass": true
+      },
+      "resume": {
+        "pass": true
+      },
+      "pause": {
+        "pass": true
+      },
+      "fps_5000": {
+        "pass": true
+      },
+      "fps_mixed": {
+        "pass": true
+      },
+      "seq_guard": {
+        "pass": true
+      },
+      "soak": {
+        "pass": true
+      },
+      "visual": {
+        "pass": true
+      },
+      "visual_light": {
+        "pass": true
+      },
+      "visual_xlarge": {
+        "pass": true
+      },
+      "model_outage": {
+        "pass": true
+      },
+      "cold_launch": {
+        "pass": true
+      },
+      "midstream_outage": {
+        "pass": true
+      },
+      "slow_model": {
+        "pass": true
+      },
+      "concurrent_clients": {
+        "pass": true
+      },
+      "heavy_concurrency": {
+        "pass": true
+      },
+      "multi_app": {
+        "pass": true
+      },
+      "fps_10000": {
+        "pass": true
+      },
+      "fps_xlarge_10000": {
+        "pass": true
+      },
+      "fps_xlarge": {
+        "pass": true
+      },
+      "reconnect_storm": {
+        "pass": true
+      },
+      "malformed_input": {
+        "pass": true
+      },
+      "intent_fuzz": {
+        "pass": true
+      },
+      "app_bad_frames": {
+        "pass": true
+      },
+      "app_bad_patches": {
+        "pass": true
+      },
+      "ledger_drift": {
+        "pass": true
+      },
+      "registry_cap": {
+        "pass": true
+      },
+      "dual_soak": {
+        "pass": true
+      },
+      "mixed_stress": {
+        "pass": true
+      },
+      "detach_ttl": {
+        "pass": true
+      },
+      "app_server_restart": {
+        "pass": true
+      },
+      "app_kill_restart": {
+        "pass": true
+      },
+      "model_restart": {
+        "pass": true
+      },
+      "interaction_storm": {
+        "pass": true
+      },
+      "total_blackout": {
+        "pass": true
+      },
+      "outbox_overflow": {
+        "pass": true
+      },
+      "dual_app_stress": {
+        "pass": true
+      },
+      "chaos_soak": {
+        "pass": true
+      },
+      "slow_consumer": {
+        "pass": true
+      },
+      "sid_collision": {
+        "pass": true
+      },
+      "multi_slow_consumer": {
+        "pass": true
+      },
+      "stream_progressive": {
+        "pass": true
+      },
+      "qa_stream_stop": {
+        "pass": true
+      },
+      "model_failover": {
+        "pass": true
+      },
+      "model_health": {
+        "pass": true
+      },
+      "origin_gate": {
+        "pass": true
+      },
+      "banner_gate": {
+        "pass": true
+      },
+      "reject_gate": {
+        "pass": true
+      },
+      "ledger_failover": {
+        "pass": true
+      },
+      "theme_gate": {
+        "pass": true
+      },
+      "textsize_gate": {
+        "pass": true
+      },
+      "control_roundtrip": {
+        "pass": true
+      },
+      "component_coverage": {
+        "pass": true
+      },
+      "a11y_audit": {
+        "pass": true
+      },
+      "control_isolation": {
+        "pass": true
+      },
+      "gallery_heavy": {
+        "pass": true
+      },
+      "fps_gallery": {
+        "pass": true
+      },
+      "fps_gallery_xlarge": {
+        "pass": true
+      },
+      "deep_nesting": {
+        "pass": true
+      },
+      "deep_frame": {
+        "pass": true
+      },
+      "nest_render": {
+        "pass": true
+      },
+      "grid_matrix": {
+        "pass": true
+      },
+      "heavy_interact": {
+        "pass": true
+      },
+      "fps_matrix": {
+        "pass": true
+      },
+      "fps_matrix_xlarge": {
+        "pass": true
+      },
+      "fps_nest": {
+        "pass": true
+      },
+      "deep_interact": {
+        "pass": true
+      },
+      "matrix_light": {
+        "pass": true
+      },
+      "deep_storm": {
+        "pass": true
+      },
+      "fps_interact": {
+        "pass": true
+      },
+      "matrix_storm": {
+        "pass": true
+      },
+      "fps_interact_xlarge": {
+        "pass": true
+      },
+      "fps_nest_interact": {
+        "pass": true
+      },
+      "fps_matrix_1000": {
+        "pass": true
+      },
+      "fps_nest_interact_xlarge": {
+        "pass": true
+      },
+      "cold_matrix": {
+        "pass": true
+      },
+      "nest_matrix": {
+        "pass": true
+      },
+      "fps_nest_matrix": {
+        "pass": true
+      },
+      "nest_matrix_storm": {
+        "pass": true
+      },
+      "nest_matrix_xlarge": {
+        "pass": true
+      },
+      "fps_nest_matrix_xlarge": {
+        "pass": true
+      },
+      "nest_matrix_light": {
+        "pass": true
+      },
+      "multi_template_stress": {
+        "pass": true
+      },
+      "multi_template_app": {
+        "pass": true
+      },
+      "scroll_anchor_vis": {
+        "pass": true
+      },
+      "scroll_anchor_multi": {
+        "pass": true
+      },
+      "fps_interact_light": {
+        "pass": true
+      },
+      "nest_matrix_storm_xlarge": {
+        "pass": true
+      },
+      "gallery_light": {
+        "pass": true
+      },
+      "fps": {
+        "pass": true,
+        "data": {
+          "interact_replies": 0,
+          "template": "dir_inventory",
+          "samples": 397,
+          "fps_p05": 68.04,
+          "gate_fps_ge_58_avg": true,
+          "fps_avg": 59.99,
+          "scroll_anchors": "n_0000->n_0999",
+          "interacts": 0,
+          "textsize": 1,
+          "fps_p50": 60,
+          "appearance": "dark"
+        }
+      },
+      "ROUND_PASS": true
+    },
+    {
+      "round": 2,
+      "start": "14:16:00",
+      "pytest": {
+        "pass": true
+      },
+      "gates": {
+        "pass": true
+      },
+      "incremental": {
+        "pass": true
+      },
+      "reflow": {
+        "pass": true
+      },
+      "token_ledger": {
+        "pass": true
+      },
+      "cloud_audit": {
+        "pass": true
+      },
+      "approval": {
+        "pass": true
+      },
+      "resume": {
+        "pass": true
+      },
+      "pause": {
+        "pass": true
+      },
+      "fps_5000": {
+        "pass": true
+      },
+      "fps_mixed": {
+        "pass": true
+      },
+      "seq_guard": {
+        "pass": true
+      },
+      "soak": {
+        "pass": true
+      },
+      "visual": {
+        "pass": true
+      },
+      "visual_light": {
+        "pass": true
+      },
+      "visual_xlarge": {
+        "pass": true
+      },
+      "model_outage": {
+        "pass": true
+      },
+      "cold_launch": {
+        "pass": true
+      },
+      "midstream_outage": {
+        "pass": true
+      },
+      "slow_model": {
+        "pass": true
+      },
+      "concurrent_clients": {
+        "pass": true
+      },
+      "heavy_concurrency": {
+        "pass": true
+      },
+      "multi_app": {
+        "pass": true
+      },
+      "fps_10000": {
+        "pass": true
+      },
+      "fps_xlarge_10000": {
+        "pass": true
+      },
+      "fps_xlarge": {
+        "pass": true
+      },
+      "reconnect_storm": {
+        "pass": true
+      },
+      "malformed_input": {
+        "pass": true
+      },
+      "intent_fuzz": {
+        "pass": true
+      },
+      "app_bad_frames": {
+        "pass": true
+      },
+      "app_bad_patches": {
+        "pass": true
+      },
+      "ledger_drift": {
+        "pass": true
+      },
+      "registry_cap": {
+        "pass": true
+      },
+      "dual_soak": {
+        "pass": true
+      },
+      "mixed_stress": {
+        "pass": true
+      },
+      "detach_ttl": {
+        "pass": true
+      },
+      "app_server_restart": {
+        "pass": true
+      },
+      "app_kill_restart": {
+        "pass": true
+      },
+      "model_restart": {
+        "pass": true
+      },
+      "interaction_storm": {
+        "pass": true
+      },
+      "total_blackout": {
+        "pass": true
+      },
+      "outbox_overflow": {
+        "pass": true
+      },
+      "dual_app_stress": {
+        "pass": true
+      },
+      "chaos_soak": {
+        "pass": true
+      },
+      "slow_consumer": {
+        "pass": true
+      },
+      "sid_collision": {
+        "pass": true
+      },
+      "multi_slow_consumer": {
+        "pass": true
+      },
+      "stream_progressive": {
+        "pass": true
+      },
+      "qa_stream_stop": {
+        "pass": true
+      },
+      "model_failover": {
+        "pass": true
+      },
+      "model_health": {
+        "pass": true
+      },
+      "origin_gate": {
+        "pass": true
+      },
+      "banner_gate": {
+        "pass": true
+      },
+      "reject_gate": {
+        "pass": true
+      },
+      "ledger_failover": {
+        "pass": true
+      },
+      "theme_gate": {
+        "pass": true
+      },
+      "textsize_gate": {
+        "pass": true
+      },
+      "control_roundtrip": {
+        "pass": true
+      },
+      "component_coverage": {
+        "pass": true
+      },
+      "a11y_audit": {
+        "pass": true
+      },
+      "control_isolation": {
+        "pass": true
+      },
+      "gallery_heavy": {
+        "pass": true
+      },
+      "fps_gallery": {
+        "pass": true
+      },
+      "fps_gallery_xlarge": {
+        "pass": true
+      },
+      "deep_nesting": {
+        "pass": true
+      },
+      "deep_frame": {
+        "pass": true
+      },
+      "nest_render": {
+        "pass": true
+      },
+      "grid_matrix": {
+        "pass": true
+      },
+      "heavy_interact": {
+        "pass": true
+      },
+      "fps_matrix": {
+        "pass": true
+      },
+      "fps_matrix_xlarge": {
+        "pass": true
+      },
+      "fps_nest": {
+        "pass": true
+      },
+      "deep_interact": {
+        "pass": true
+      },
+      "matrix_light": {
+        "pass": true
+      },
+      "deep_storm": {
+        "pass": true
+      },
+      "fps_interact": {
+        "pass": true
+      },
+      "matrix_storm": {
+        "pass": true
+      },
+      "fps_interact_xlarge": {
+        "pass": true
+      },
+      "fps_nest_interact": {
+        "pass": true
+      },
+      "fps_matrix_1000": {
+        "pass": true
+      },
+      "fps_nest_interact_xlarge": {
+        "pass": true
+      },
+      "cold_matrix": {
+        "pass": true
+      },
+      "nest_matrix": {
+        "pass": true
+      },
+      "fps_nest_matrix": {
+        "pass": true
+      },
+      "nest_matrix_storm": {
+        "pass": true
+      },
+      "nest_matrix_xlarge": {
+        "pass": true
+      },
+      "fps_nest_matrix_xlarge": {
+        "pass": true
+      },
+      "nest_matrix_light": {
+        "pass": true
+      },
+      "multi_template_stress": {
+        "pass": true
+      },
+      "multi_template_app": {
+        "pass": true
+      },
+      "scroll_anchor_vis": {
+        "pass": true
+      },
+      "scroll_anchor_multi": {
+        "pass": true
+      },
+      "fps_interact_light": {
+        "pass": true
+      },
+      "nest_matrix_storm_xlarge": {
+        "pass": true
+      },
+      "gallery_light": {
+        "pass": true
+      },
+      "fps": {
+        "pass": true,
+        "data": {
+          "interact_replies": 0,
+          "gate_fps_ge_58_avg": true,
+          "appearance": "dark",
+          "fps_avg": 60,
+          "samples": 401,
+          "interacts": 0,
+          "textsize": 1,
+          "template": "dir_inventory",
+          "scroll_anchors": "n_0000->n_0999",
+          "fps_p50": 60,
+          "fps_p05": 64.6
+        }
+      },
+      "ROUND_PASS": true
+    },
+    {
+      "round": 3,
+      "start": "15:18:41",
+      "pytest": {
+        "pass": true
+      },
+      "gates": {
+        "pass": true
+      },
+      "incremental": {
+        "pass": true
+      },
+      "reflow": {
+        "pass": true
+      },
+      "token_ledger": {
+        "pass": true
+      },
+      "cloud_audit": {
+        "pass": true
+      },
+      "approval": {
+        "pass": true
+      },
+      "resume": {
+        "pass": true
+      },
+      "pause": {
+        "pass": true
+      },
+      "fps_5000": {
+        "pass": true
+      },
+      "fps_mixed": {
+        "pass": true
+      },
+      "seq_guard": {
+        "pass": true
+      },
+      "soak": {
+        "pass": true
+      },
+      "visual": {
+        "pass": true
+      },
+      "visual_light": {
+        "pass": true
+      },
+      "visual_xlarge": {
+        "pass": true
+      },
+      "model_outage": {
+        "pass": true
+      },
+      "cold_launch": {
+        "pass": true
+      },
+      "midstream_outage": {
+        "pass": true
+      },
+      "slow_model": {
+        "pass": true
+      },
+      "concurrent_clients": {
+        "pass": true
+      },
+      "heavy_concurrency": {
+        "pass": true
+      },
+      "multi_app": {
+        "pass": true
+      },
+      "fps_10000": {
+        "pass": true
+      },
+      "fps_xlarge_10000": {
+        "pass": true
+      },
+      "fps_xlarge": {
+        "pass": true
+      },
+      "reconnect_storm": {
+        "pass": true
+      },
+      "malformed_input": {
+        "pass": true
+      },
+      "intent_fuzz": {
+        "pass": true
+      },
+      "app_bad_frames": {
+        "pass": true
+      },
+      "app_bad_patches": {
+        "pass": true
+      },
+      "ledger_drift": {
+        "pass": true
+      },
+      "registry_cap": {
+        "pass": true
+      },
+      "dual_soak": {
+        "pass": true
+      },
+      "mixed_stress": {
+        "pass": true
+      },
+      "detach_ttl": {
+        "pass": true
+      },
+      "app_server_restart": {
+        "pass": true
+      },
+      "app_kill_restart": {
+        "pass": true
+      },
+      "model_restart": {
+        "pass": true
+      },
+      "interaction_storm": {
+        "pass": true
+      },
+      "total_blackout": {
+        "pass": true
+      },
+      "outbox_overflow": {
+        "pass": true
+      },
+      "dual_app_stress": {
+        "pass": true
+      },
+      "chaos_soak": {
+        "pass": true
+      },
+      "slow_consumer": {
+        "pass": true
+      },
+      "sid_collision": {
+        "pass": true
+      },
+      "multi_slow_consumer": {
+        "pass": true
+      },
+      "stream_progressive": {
+        "pass": true
+      },
+      "qa_stream_stop": {
+        "pass": true
+      },
+      "model_failover": {
+        "pass": true
+      },
+      "model_health": {
+        "pass": true
+      },
+      "origin_gate": {
+        "pass": true
+      },
+      "banner_gate": {
+        "pass": true
+      },
+      "reject_gate": {
+        "pass": true
+      },
+      "ledger_failover": {
+        "pass": true
+      },
+      "theme_gate": {
+        "pass": true
+      },
+      "textsize_gate": {
+        "pass": true
+      },
+      "control_roundtrip": {
+        "pass": true
+      },
+      "component_coverage": {
+        "pass": true
+      },
+      "a11y_audit": {
+        "pass": true
+      },
+      "control_isolation": {
+        "pass": true
+      },
+      "gallery_heavy": {
+        "pass": true
+      },
+      "fps_gallery": {
+        "pass": true
+      },
+      "fps_gallery_xlarge": {
+        "pass": true
+      },
+      "deep_nesting": {
+        "pass": true
+      },
+      "deep_frame": {
+        "pass": true
+      },
+      "nest_render": {
+        "pass": true
+      },
+      "grid_matrix": {
+        "pass": true
+      },
+      "heavy_interact": {
+        "pass": true
+      },
+      "fps_matrix": {
+        "pass": true
+      },
+      "fps_matrix_xlarge": {
+        "pass": true
+      },
+      "fps_nest": {
+        "pass": true
+      },
+      "deep_interact": {
+        "pass": true
+      },
+      "matrix_light": {
+        "pass": true
+      },
+      "deep_storm": {
+        "pass": true
+      },
+      "fps_interact": {
+        "pass": true
+      },
+      "matrix_storm": {
+        "pass": true
+      },
+      "fps_interact_xlarge": {
+        "pass": true
+      },
+      "fps_nest_interact": {
+        "pass": true
+      },
+      "fps_matrix_1000": {
+        "pass": true
+      },
+      "fps_nest_interact_xlarge": {
+        "pass": true
+      },
+      "cold_matrix": {
+        "pass": true
+      },
+      "nest_matrix": {
+        "pass": true
+      },
+      "fps_nest_matrix": {
+        "pass": true
+      },
+      "nest_matrix_storm": {
+        "pass": true
+      },
+      "nest_matrix_xlarge": {
+        "pass": true
+      },
+      "fps_nest_matrix_xlarge": {
+        "pass": true
+      },
+      "nest_matrix_light": {
+        "pass": true
+      },
+      "multi_template_stress": {
+        "pass": true
+      },
+      "multi_template_app": {
+        "pass": true
+      },
+      "scroll_anchor_vis": {
+        "pass": true
+      },
+      "scroll_anchor_multi": {
+        "pass": true
+      },
+      "fps_interact_light": {
+        "pass": true
+      },
+      "nest_matrix_storm_xlarge": {
+        "pass": true
+      },
+      "gallery_light": {
+        "pass": true
+      },
+      "fps": {
+        "pass": true,
+        "data": {
+          "appearance": "dark",
+          "scroll_anchors": "n_0000->n_0999",
+          "samples": 397,
+          "fps_p50": 60,
+          "template": "dir_inventory",
+          "gate_fps_ge_58_avg": true,
+          "fps_avg": 60,
+          "fps_p05": 67.9,
+          "textsize": 1,
+          "interacts": 0,
+          "interact_replies": 0
+        }
+      },
+      "ROUND_PASS": true
+    }
+  ],
+  "ALL_ROUNDS_PASS": true
+}

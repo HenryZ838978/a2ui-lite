@@ -1,0 +1,11 @@
+.venv/
+logs/
+*.log
+session.err
+session.jsonl
+results/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
